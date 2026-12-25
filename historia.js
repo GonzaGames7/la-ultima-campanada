@@ -4,6 +4,7 @@ const INTRO=[
  {zona:'bosque',cam:[40,1],act:[['E','apestado',-430,1],['E','apestado',-190,1],['E','apestado',60,1],['E','apestado',330,1]],t:'Los solitarios empezaron a oír una campana. Al tercer tañido, algo los arrastraba hacia ella.',bong:1},
  {zona:'bosque',cam:[120,1.02],act:[['E','talador',200,-1]],t:[['','El Talador vivía solo, pero los árboles le hacían compañía. Aguantó cuerdo, haciendo ataúdes con ellos.'],['','Hasta que taló el último. Entonces se quedó solo de verdad y perdió la cabeza.']]},
  {zona:'cripta',cam:[120,1.02],act:[['E','rey',200,-1]],t:'El Rey cerró la puerta con su pueblo fuera, para salvarse. Fue el primero en oírla.'},
+ {zona:'catedral',cam:[110,1.12],act:[['E','obispo',180,-1]],t:'Y en la catedral, el Obispo sigue tocando. No soporta que se vaya nadie.',bong:1},
  {zona:'bosque',cam:[-40,1.02],act:[['H','brujo',2,-470],['H','clerigo',0,-190],['H','picaro',0,80],['H','guerrero',0,330]],cadena:1,t:'Vosotros os habéis atado unos a otros para que la soledad no os alcance. Una sola cuerda, hasta la catedral, para callar la campana.'},
  {zona:'bosque',cam:[60,1.12],act:[['H','brujo',2,-470],['H','clerigo',0,-190],['H','picaro',0,80],['H','guerrero',0,330]],cadena:1,t:'Nadie llega solo.',bong:1}
 ];
