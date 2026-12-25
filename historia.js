@@ -1,10 +1,11 @@
 // HISTORIA: todos los textos de Vallehondo. Para cambiar el relato basta con tocar este archivo.
 const INTRO=[
  {zona:'catedral',cam:[90,1.02],act:[['E','obispo',180,-1]],t:'En Vallehondo, la peste no entra por la sangre. Entra por la soledad.',bong:1},
- {zona:'bosque',cam:[40,1],act:[['E','apestado',-430,1],['E','apestado',-190,1],['E','apestado',60,1],['E','apestado',330,1]],t:'Quien se queda solo oye una campana. A la tercera noche se levanta y camina hacia ella.',bong:1},
+ {zona:'bosque',cam:[40,1],act:[['E','apestado',-430,1],['E','apestado',-190,1],['E','apestado',60,1],['E','apestado',330,1]],t:'Los solitarios empezaron a oír una campana. Al tercer tañido, algo los arrastraba hacia ella.',bong:1},
+ {zona:'bosque',cam:[120,1.02],act:[['E','talador',200,-1]],t:[['','El Talador vivía solo, pero los árboles le hacían compañía. Aguantó cuerdo, haciendo ataúdes con ellos.'],['','Hasta que taló el último. Entonces se quedó solo de verdad y perdió la cabeza.']]},
  {zona:'cripta',cam:[120,1.02],act:[['E','rey',200,-1]],t:'El Rey cerró la puerta con su pueblo fuera, para salvarse. Fue el primero en oírla.'},
- {zona:'bosque',cam:[-40,1.02],act:[['H','brujo',2,-470],['H','clerigo',0,-190],['H','picaro',0,80],['H','guerrero',0,330]],cadena:1,t:'Vosotros os habéis atado unos a otros. Una sola cuerda, hasta la catedral, para callar la campana.'},
- {zona:'bosque',cam:[60,1.12],act:[['H','brujo',2,-470],['H','clerigo',0,-190],['H','picaro',0,80],['H','guerrero',0,330]],cadena:1,t:'Mientras alguien tire del otro lado, nadie la oye.',bong:1}
+ {zona:'bosque',cam:[-40,1.02],act:[['H','brujo',2,-470],['H','clerigo',0,-190],['H','picaro',0,80],['H','guerrero',0,330]],cadena:1,t:'Vosotros os habéis atado unos a otros para que la soledad no os alcance. Una sola cuerda, hasta la catedral, para callar la campana.'},
+ {zona:'bosque',cam:[60,1.12],act:[['H','brujo',2,-470],['H','clerigo',0,-190],['H','picaro',0,80],['H','guerrero',0,330]],cadena:1,t:'Nadie llega solo.',bong:1}
 ];
 const EPILOGO=[
  {zona:'catedral',cam:[90,1.02],act:[['E','obispo',180,-1]],t:'El Obispo suelta la cuerda. No llamaba a los muertos. Llamaba a cualquiera.'},
